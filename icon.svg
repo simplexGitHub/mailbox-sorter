@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="#2563eb"/>
+  <!-- Mailbox body -->
+  <path d="M 128 200 Q 128 152 176 152 L 336 152 Q 384 152 384 200 L 384 360 L 128 360 Z" fill="#ffffff"/>
+  <!-- Mailbox flag -->
+  <rect x="380" y="180" width="14" height="80" fill="#ef4444"/>
+  <rect x="394" y="180" width="40" height="34" fill="#ef4444"/>
+  <!-- Letter slot -->
+  <rect x="172" y="220" width="120" height="14" rx="4" fill="#1e3a8a"/>
+  <!-- Envelope coming out -->
+  <rect x="192" y="248" width="128" height="80" rx="6" fill="#fef3c7" stroke="#1e3a8a" stroke-width="4"/>
+  <path d="M 192 254 L 256 296 L 320 254" fill="none" stroke="#1e3a8a" stroke-width="4"/>
+</svg>
